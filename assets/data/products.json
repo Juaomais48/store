@@ -61,7 +61,7 @@
     "passes": [
       {
         "id": "bencao",
-        "name": "Benção da Lua Nova",
+        "name": "Bênção da Lua Nova",
         "image": "/store/assets/images/png/bencao.png",
         "oldPrice": 25.90,
         "price": 21.90,
@@ -90,14 +90,6 @@
         "oldPrice": 99.90,
         "price": 81.90,
         "hasTray": false
-      },
-      {
-        "id": "coroup",
-        "name": "UP de Hino para Coro",
-        "image": "/store/assets/images/png/coroUP.png",
-        "oldPrice": 49.90,
-        "price": 42.90,
-        "hasTray": false
       }
     ],
     "hacks": [
@@ -108,35 +100,54 @@
         "price": 46.90,
         "hasTray": true,
         "durations": [
-          {"text": "Shika Beta - Vitalício", "price": 64.90},
+          {"text": "Shika Beta - Vitalício", "price": 84.90},
           {"text": "Shika Alpha - 7 dias", "price": 46.90},
-          {"text": "Shika Alpha - 30 dias", "price": 100.90},
-          {"text": "Shika Alpha - Vitalício", "price": 400.90}
+          {"text": "Shika Alpha - 30 dias", "price": 84.90},
+          {"text": "Shika Alpha - Vitalício", "price": 582.90}
+        ]
+      },
+      {
+        "id": "shikamobile",
+        "name": "Menu Shika Mobile",
+        "image": "/store/assets/images/gif/shika.gif",
+        "price": 25.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 25.90},
+          {"text": "7 dias", "price": 38.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 559.90}
+        ]
+      },
+      {
+        "id": "shikaios",
+        "name": "Menu Shika iOS",
+        "image": "/store/assets/images/gif/shika.gif",
+        "price": 27.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 27.90},
+          {"text": "7 dias", "price": 40.90},
+          {"text": "30 dias", "price": 79.90},
+          {"text": "iPhone - Garantia de 1 mês", "price": 27.90},
+          {"text": "iPhone - Garantia de 2 meses", "price": 40.90},
+          {"text": "iPhone - Garantia de 3 meses", "price": 50.90},
+          {"text": "iPhone - Garantia de 6 meses", "price": 60.90},
+          {"text": "iPhone - Garantia de 10 meses", "price": 70.90},
+          {"text": "iPad - Garantia de 10 meses", "price": 50.90},
+          {"text": "iPhone - Garantia vitalícia", "price": 100.90}
         ]
       },
       {
         "id": "unicore",
         "name": "Menu UniCore",
         "image": "/store/assets/images/png/uni.png",
-        "price": 21.90,
+        "price": 28.90,
         "hasTray": true,
         "durations": [
-          {"text": "1 dia", "price": 21.90},
+          {"text": "1 dia", "price": 28.90},
           {"text": "7 dias", "price": 42.90},
           {"text": "30 dias", "price": 84.90}
-        ]
-      },
-      {
-        "id": "antiaddict",
-        "name": "Menu Antiaddict",
-        "image": "/store/assets/images/png/antiaddict.png",
-        "price": 15.90,
-        "hasTray": true,
-        "durations": [
-          {"text": "1 dia", "price": 15.90},
-          {"text": "3 dias", "price": 25.90},
-          {"text": "7 dias", "price": 36.90},
-          {"text": "30 dias", "price": 92.90}
         ]
       },
       {
@@ -149,6 +160,52 @@
           {"text": "1 dia", "price": 15.90},
           {"text": "7 dias", "price": 28.90},
           {"text": "30 dias", "price": 50.90}
+        ]
+      },
+      {
+        "id": "antiaddict",
+        "name": "Menu Antiaddict",
+        "image": "/store/assets/images/png/antiaddict.png",
+        "price": 15.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 15.90},
+          {"text": "3 dias", "price": 25.90},
+          {"text": "7 dias", "price": 36.90},
+          {"text": "30 dias", "price": 84.90}
+        ]
+      },
+      {
+        "id": "antiaddictmobile",
+        "name": "Menu Antiaddict Mobile (Add-on)",
+        "image": "/store/assets/images/png/antiaddict.png",
+        "price": 28.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "Add-on Mobile", "price": 28.90}
+        ]
+      },
+      {
+        "id": "shibal",
+        "name": "Menu Shibal",
+        "image": "/store/assets/images/png/shibal.png",
+        "price": 38.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "Acesso ao Servidor", "price": 38.90}
+        ]
+      },
+      {
+        "id": "slashgi",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
         ]
       }
     ]
@@ -240,7 +297,7 @@
         "durations": [
           {"text": "1 dia", "price": 11.90},
           {"text": "7 dias", "price": 27.90},
-          {"text": "30 dias", "price": 55.90}
+          {"text": "30 dias", "price": 42.90}
         ]
       },
       {
@@ -251,8 +308,20 @@
         "hasTray": true,
         "durations": [
           {"text": "1 dia", "price": 8.90},
-          {"text": "7 dias", "price": 16.90},
-          {"text": "30 dias", "price": 26.90}
+          {"text": "7 dias", "price": 15.90},
+          {"text": "30 dias", "price": 28.90}
+        ]
+      },
+      {
+        "id": "meme",
+        "name": "Menu Meme",
+        "image": "/store/assets/images/png/meme.png",
+        "price": 15.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 15.90},
+          {"text": "7 dias", "price": 27.90},
+          {"text": "30 dias", "price": 50.90}
         ]
       }
     ]
@@ -382,7 +451,33 @@
         "durations": [
           {"text": "3 dias", "price": 21.90},
           {"text": "7 dias", "price": 32.90},
-          {"text": "30 dias", "price": 53.90}
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
+        ]
+      },
+      {
+        "id": "torako",
+        "name": "Menu Torako",
+        "image": "/store/assets/images/png/torako.png",
+        "price": 25.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 25.90},
+          {"text": "7 dias", "price": 46.90},
+          {"text": "30 dias", "price": 68.90}
+        ]
+      },
+      {
+        "id": "echo",
+        "name": "Menu Echo",
+        "image": "/store/assets/images/png/echo.png",
+        "price": 10.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 10.90},
+          {"text": "7 dias", "price": 21.90},
+          {"text": "14 dias", "price": 32.90},
+          {"text": "30 dias", "price": 72.90}
         ]
       }
     ]
@@ -411,7 +506,7 @@
         "image": "/store/assets/images/png/980monocromos.png",
         "bonus": "+ 980 na Primeira Recarga",
         "oldPrice": 79.90,
-        "price": 69.90
+        "price": 66.90
       },
       {
         "id": "1980monocromos",
@@ -447,6 +542,22 @@
       }
     ],
     "passes": [
+      {
+        "id": "passe-base-zzz",
+        "name": "Passe Base",
+        "image": "/store/assets/images/png/passe-base-zzz.png",
+        "oldPrice": 49.90,
+        "price": 45.90,
+        "hasTray": false
+      },
+      {
+        "id": "passe-avancado-zzz",
+        "name": "Passe Avançado",
+        "image": "/store/assets/images/png/passe-avancado-zzz.png",
+        "oldPrice": 99.90,
+        "price": 90.90,
+        "hasTray": false
+      },
       {
         "id": "interlaco",
         "name": "Assinatura da Interlaço",
@@ -485,60 +596,44 @@
         "hasTray": true,
         "durations": [
           {"text": "1 dia", "price": 8.90},
-          {"text": "7 dias", "price": 12.90},
-          {"text": "30 dias", "price": 24.90}
+          {"text": "7 dias", "price": 15.90},
+          {"text": "30 dias", "price": 28.90}
         ]
       },
       {
         "id": "mintyzzzmobile",
         "name": "Menu Minty ZZZ Mobile",
         "image": "/store/assets/images/webp/minty.webp",
+        "price": 8.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 8.90},
+          {"text": "7 dias", "price": 15.90},
+          {"text": "30 dias", "price": 28.90}
+        ]
+      },
+      {
+        "id": "chiharu",
+        "name": "Menu Chiharu",
+        "image": "/store/assets/images/png/chiharu.png",
         "price": 11.90,
         "hasTray": true,
         "durations": [
           {"text": "1 dia", "price": 11.90},
-          {"text": "7 dias", "price": 15.90},
-          {"text": "30 dias", "price": 28.90}
-        ]
-      }
-    ]
-  },
-  "dna": {
-    "hacks": [
-      {
-        "id": "unidna",
-        "name": "Menu UniDna",
-        "image": "/store/assets/images/png/uni.png",
-        "price": 16.90,
-        "hasTray": true,
-        "durations": [
-          {"text": "1 dia", "price": 16.90},
-          {"text": "7 dias", "price": 28.90},
-          {"text": "30 dias", "price": 55.90}
+          {"text": "7 dias", "price": 27.90},
+          {"text": "30 dias", "price": 50.90}
         ]
       },
       {
-        "id": "mintydna",
-        "name": "Menu Minty DNA",
-        "image": "/store/assets/images/webp/minty.webp",
-        "price": 10.90,
+        "id": "chiharumobile",
+        "name": "Menu Chiharu Mobile",
+        "image": "/store/assets/images/png/chiharu.png",
+        "price": 15.90,
         "hasTray": true,
         "durations": [
-          {"text": "3 dias", "price": 10.90},
-          {"text": "7 dias", "price": 25.90},
-          {"text": "30 dias", "price": 30.90}
-        ]
-      },
-      {
-        "id": "slashdna",
-        "name": "Menu Slash",
-        "image": "/store/assets/images/png/slash.png",
-        "price": 21.90,
-        "hasTray": true,
-        "durations": [
-          {"text": "3 dias", "price": 21.90},
-          {"text": "7 dias", "price": 32.90},
-          {"text": "30 dias", "price": 53.90}
+          {"text": "1 dia", "price": 15.90},
+          {"text": "7 dias", "price": 27.90},
+          {"text": "30 dias", "price": 50.90}
         ]
       }
     ]
@@ -565,7 +660,7 @@
         "hasTray": true,
         "durations": [
           {"text": "3 dias", "price": 10.90},
-          {"text": "7 dias", "price": 23.90},
+          {"text": "7 dias", "price": 27.90},
           {"text": "30 dias", "price": 38.90}
         ]
       },
@@ -573,10 +668,10 @@
         "id": "kittenfieldae",
         "name": "Menu KittenField",
         "image": "/store/assets/images/gif/kitten.gif",
-        "price": 58.90,
+        "price": 68.90,
         "hasTray": true,
         "durations": [
-          {"text": "KittenField - 30 dias", "price": 58.90}
+          {"text": "KittenField - 30 dias", "price": 68.90}
         ]
       },
       {
@@ -588,20 +683,20 @@
         "durations": [
           {"text": "3 dias", "price": 28.90},
           {"text": "7 dias", "price": 53.90},
-          {"text": "30 dias", "price": 88.90}
+          {"text": "30 dias", "price": 84.90}
         ]
       },
       {
         "id": "ankoe",
         "name": "Menu Anko",
         "image": "/store/assets/images/gif/shika.gif",
-        "price": 25.90,
+        "price": 6.90,
         "hasTray": true,
         "durations": [
-          {"text": "1 dia", "price": 60.90},
+          {"text": "1 dia", "price": 6.90},
           {"text": "3 dias", "price": 25.90},
           {"text": "7 dias", "price": 40.90},
-          {"text": "30 dias", "price": 92.90}
+          {"text": "30 dias", "price": 53.90}
         ]
       },
       {
@@ -613,7 +708,8 @@
         "durations": [
           {"text": "3 dias", "price": 21.90},
           {"text": "7 dias", "price": 32.90},
-          {"text": "30 dias", "price": 53.90}
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
         ]
       }
     ]
@@ -628,7 +724,7 @@
         "hasTray": true,
         "durations": [
           {"text": "1 dia", "price": 28.90},
-          {"text": "7 dias", "price": 50.90},
+          {"text": "7 dias", "price": 42.90},
           {"text": "30 dias", "price": 84.90}
         ]
       },
@@ -660,13 +756,38 @@
         "id": "kinunte",
         "name": "Menu Kinu",
         "image": "/store/assets/images/gif/shika.gif",
+        "price": 6.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 6.90},
+          {"text": "3 dias", "price": 25.90},
+          {"text": "7 dias", "price": 40.90},
+          {"text": "30 dias", "price": 53.90}
+        ]
+      },
+      {
+        "id": "kinumobilente",
+        "name": "Menu Kinu Mobile",
+        "image": "/store/assets/images/gif/shika.gif",
         "price": 25.90,
         "hasTray": true,
         "durations": [
-          {"text": "1 dia", "price": 60.90},
           {"text": "3 dias", "price": 25.90},
-          {"text": "7 dias", "price": 40.90},
-          {"text": "30 dias", "price": 92.90}
+          {"text": "7 dias", "price": 38.90},
+          {"text": "30 dias", "price": 53.90}
+        ]
+      },
+      {
+        "id": "slashnte",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
         ]
       }
     ]
@@ -712,6 +833,19 @@
           {"text": "7 dias", "price": 53.90},
           {"text": "30 dias", "price": 88.90}
         ]
+      },
+      {
+        "id": "slashsla",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
+        ]
       }
     ]
   },
@@ -721,10 +855,10 @@
         "id": "unimsd",
         "name": "Menu UniStarDive",
         "image": "/store/assets/images/png/uni.png",
-        "price": 16.90,
+        "price": 15.90,
         "hasTray": true,
         "durations": [
-          {"text": "1 dia", "price": 16.90},
+          {"text": "1 dia", "price": 15.90},
           {"text": "7 dias", "price": 28.90},
           {"text": "30 dias", "price": 72.90}
         ]
@@ -733,12 +867,25 @@
         "id": "lumenmsd",
         "name": "Menu Lumen",
         "image": "/store/assets/images/webp/lumen.webp",
-        "price": 23.90,
+        "price": 27.90,
         "hasTray": true,
         "durations": [
-          {"text": "3 dias", "price": 23.90},
+          {"text": "3 dias", "price": 27.90},
           {"text": "7 dias", "price": 44.90},
           {"text": "30 dias", "price": 60.90}
+        ]
+      },
+      {
+        "id": "slashmsd",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
         ]
       }
     ]
@@ -756,21 +903,69 @@
           {"text": "7 dias", "price": 18.90},
           {"text": "30 dias", "price": 25.90}
         ]
+      },
+      {
+        "id": "mitsuliteba",
+        "name": "Menu Mitsu Lite",
+        "image": "/store/assets/images/png/mitsu.png",
+        "price": 25.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "30 dias", "price": 25.90}
+        ]
+      },
+      {
+        "id": "slashba",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
+        ]
       }
     ]
   },
   "sts": {
     "hacks": [
       {
-        "id": "sorokasts",
-        "name": "Menu Soroka",
-        "image": "/store/assets/images/png/soroka.png",
-        "price": 10.90,
+        "id": "mitsustandardsts",
+        "name": "Menu Mitsu Standard",
+        "image": "/store/assets/images/png/mitsu.png",
+        "price": 28.90,
         "hasTray": true,
         "durations": [
-          {"text": "1 dia", "price": 10.90},
-          {"text": "7 dias", "price": 18.90},
-          {"text": "30 dias", "price": 25.90}
+          {"text": "3 dias", "price": 28.90},
+          {"text": "7 dias", "price": 44.90},
+          {"text": "30 dias", "price": 79.90}
+        ]
+      },
+      {
+        "id": "mitsuapsts",
+        "name": "Menu Mitsu AP",
+        "image": "/store/assets/images/png/mitsu.png",
+        "price": 25.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 25.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 50.90}
+        ]
+      },
+      {
+        "id": "slashsts",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
         ]
       }
     ]
@@ -787,6 +982,121 @@
           {"text": "1 dia", "price": 10.90},
           {"text": "7 dias", "price": 18.90},
           {"text": "30 dias", "price": 25.90}
+        ]
+      }
+    ]
+  },
+  "anim": {
+    "hacks": [
+      {
+        "id": "unianim",
+        "name": "Menu UniAnim",
+        "image": "/store/assets/images/png/uni.png",
+        "price": 16.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 16.90},
+          {"text": "7 dias", "price": 38.90},
+          {"text": "30 dias", "price": 79.90}
+        ]
+      },
+      {
+        "id": "ukaianim",
+        "name": "Menu Ukai",
+        "image": "/store/assets/images/png/ukai.png",
+        "price": 11.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 11.90},
+          {"text": "7 dias", "price": 27.90},
+          {"text": "30 dias", "price": 53.90}
+        ]
+      },
+      {
+        "id": "ukaimobileanim",
+        "name": "Menu Ukai Mobile",
+        "image": "/store/assets/images/png/ukai.png",
+        "price": 11.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 11.90},
+          {"text": "7 dias", "price": 27.90},
+          {"text": "30 dias", "price": 53.90}
+        ]
+      },
+      {
+        "id": "slashanim",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
+        ]
+      }
+    ]
+  },
+  "azp": {
+    "hacks": [
+      {
+        "id": "mitsuapazp",
+        "name": "Menu Mitsu AP",
+        "image": "/store/assets/images/png/mitsu.png",
+        "price": 25.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 25.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 50.90}
+        ]
+      },
+      {
+        "id": "slashazp",
+        "name": "Menu Slash",
+        "image": "/store/assets/images/png/slash.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 53.90},
+          {"text": "Vitalício", "price": 1000.90}
+        ]
+      }
+    ]
+  },
+  "mho": {
+    "hacks": [
+      {
+        "id": "nerumobilemho",
+        "name": "Menu Neru Mobile",
+        "image": "/store/assets/images/png/neru.png",
+        "price": 21.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "1 dia", "price": 21.90},
+          {"text": "7 dias", "price": 32.90},
+          {"text": "30 dias", "price": 58.90}
+        ]
+      }
+    ]
+  },
+  "wwm": {
+    "hacks": [
+      {
+        "id": "echo2wwm",
+        "name": "Menu Echo 2",
+        "image": "/store/assets/images/png/echo.png",
+        "price": 8.90,
+        "hasTray": true,
+        "durations": [
+          {"text": "3 dias", "price": 8.90},
+          {"text": "7 dias", "price": 16.90},
+          {"text": "14 dias", "price": 38.90},
+          {"text": "30 dias", "price": 79.90}
         ]
       }
     ]
