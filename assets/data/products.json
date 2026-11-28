@@ -239,7 +239,7 @@
       {
         "id": "1980fragmentos",
         "name": "1.980 Fragmentos",
-        "image": "/store/assets/images/png/1980gragmentos.png",
+        "image": "/store/assets/images/png/1980fragmentos.png",
         "bonus": "+ 1.980 na Primeira Recarga",
         "oldPrice": 149.90,
         "price": 142.90
@@ -382,7 +382,7 @@
         "image": "/store/assets/images/gif/money.gif",
         "bonus": "+ 13.080 na Primeira Recarga",
         "oldPrice": 1079.95,
-        "price": 1060.90
+        "price": 1079.90
       }
     ],
     "passes": [
@@ -439,7 +439,7 @@
         "price": 139.90,
         "hasTray": true,
         "durations": [
-          {"text": "KittenWaves - Vitalício", "price": 139.90}
+          {"text": "KittenWaves Vitalício", "price": 139.90}
         ]
       },
       {
@@ -687,7 +687,7 @@
         ]
       },
       {
-        "id": "ankoe",
+        "id": "ankoae",
         "name": "Menu Anko",
         "image": "/store/assets/images/gif/shika.gif",
         "price": 6.90,
