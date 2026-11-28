@@ -616,9 +616,6 @@ function initializeProducts() {
     initializeCategoryProducts('zzz', 'passes', 'Passes e Assinaturas');
     initializeCategoryProducts('zzz', 'hacks', 'Hacks e Bypass');
 
-    // Inicializar produtos do Duel Night Abyss
-    initializeCategoryProducts('dna', 'hacks', 'Hacks e Bypass');
-
     // Inicializar produtos do Arknights Endfield
     initializeCategoryProducts('arknights', 'hacks', 'Hacks e Bypass');
 
@@ -642,6 +639,18 @@ function initializeProducts() {
 
     // Inicializar produtos do Tower of Fantasy
     initializeCategoryProducts('tof', 'hacks', 'Hacks e Bypass');
+
+    // Inicializar produtos do Aniimo
+    initializeCategoryProducts('anim', 'hacks', 'Hacks e Bypass');
+
+    // Inicializar produtos do Azur Promilia
+    initializeCategoryProducts('azp', 'hacks', 'Hacks e Bypass');
+
+    // Inicializar produtos do Monster Hunter Outlanders
+    initializeCategoryProducts('mho', 'hacks', 'Hacks e Bypass');
+
+    // Inicializar produtos do Winds Where Meet
+    initializeCategoryProducts('wwm', 'hacks', 'Hacks e Bypass');
 }
 
 /**

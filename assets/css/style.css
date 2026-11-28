@@ -244,7 +244,6 @@ body {
 .category-card.starrail  { --cover: url('/store/assets/images/webp/hsr.webp'); }
 .category-card.wuwa      { --cover: url('/store/assets/images/webp/wuwa.webp'); }
 .category-card.zzz       { --cover: url('/store/assets/images/webp/zzz.webp'); }
-.category-card.dna       { --cover: url('/store/assets/images/webp/dna.webp'); }
 .category-card.bp        { --cover: url('/store/assets/images/webp/bp.webp'); }
 .category-card.arknights { --cover: url('/store/assets/images/webp/arknights.webp'); }
 .category-card.nte       { --cover: url('/store/assets/images/webp/nte.webp'); }
@@ -254,6 +253,10 @@ body {
 .category-card.sla       { --cover: url('/store/assets/images/webp/sla.webp'); }
 .category-card.sts       { --cover: url('/store/assets/images/webp/sts.webp'); }
 .category-card.tof       { --cover: url('/store/assets/images/webp/tof.webp'); }
+.category-card.anim      { --cover: url('/store/assets/images/webp/anim.webp'); }
+.category-card.azp       { --cover: url('/store/assets/images/webp/azp.webp'); }
+.category-card.mho       { --cover: url('/store/assets/images/webp/mho.webp'); }
+.category-card.wwm       { --cover: url('/store/assets/images/webp/wwm.webp'); }
 
 /* ---------- Modo estante (jogo selecionado) ----------
    Os livros ficam em pé, lado a lado, apoiados na prateleira. */
